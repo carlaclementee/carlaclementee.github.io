@@ -193,8 +193,7 @@ summary{cursor:pointer}details p{margin:14px 0}
   #reloj span{display:none}
 }
 @media(max-width:700px),(max-aspect-ratio:4/5){
-  :root{--icono:calc(min(24vw,14vh,117px)*var(--escala));--tipo:clamp(.85rem,3.55vw,1.05rem);--alto:calc(37px + env(safe-area-inset-bottom,0px))}
-  #nota{display:none}
+:root{--icono:calc(min(18vw,10.5vh,88px)*var(--escala));--tipo:clamp(.85rem,3.55vw,1.05rem);--alto:calc(37px + env(safe-area-inset-bottom,0px))}  #nota{display:none}
   #barra{top:auto;bottom:0;padding:0 5px env(safe-area-inset-bottom,0px);font-size:.88rem;letter-spacing:-.03em}
   #menus{flex:1;justify-content:space-around;overflow-x:auto;scrollbar-width:none}
   #menus button{padding:0 6px}
