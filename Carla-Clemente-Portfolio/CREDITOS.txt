@@ -1,0 +1,13 @@
+Portfolio de Carla Clemente Alonso
+
+Referencia visual y procedencia
+Plantilla X976, variante de escritorio de Cargo
+https://cargo.site/templates/preview/3434467
+https://5608.cargo.site/
+
+El fondo de rocas y los iconos de documento, disco, ordenador, archivo, carpeta, globo (opcional) y contacto proceden de los recursos visibles de esa demostración. En la copia local, landscape.jpg se llama rocas.jpg y Group-344.png se llama ordenador.png. Sus derechos corresponden a sus autores. Estos archivos no se distribuyen con una licencia nueva. Antes de usarlos fuera de Cargo, comprueba los permisos aplicables o sustitúyelos desde el editor.
+
+El retrato, el avatar, las fotos, la presentación, los textos de base y las ilustraciones de proyectos proceden de los materiales personales del portfolio de Carla. Los gráficos de proyecto son ilustraciones, salvo la captura del mapa de FireRisk.
+
+La tipografía DM Sans se acompaña de su licencia SIL Open Font License en recursos/fuentes/dm-sans-OFL.txt.
+El código del escritorio y del panel se ha escrito para este proyecto. La web es independiente de la plataforma Cargo.
